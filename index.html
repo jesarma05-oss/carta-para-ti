@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="rain-container"></div>
+
+    <!-- Primera Tarjeta -->
+    <div class="card" id="tarjeta-1">
+        <div class="icono-corazon">❤️</div>
+        <h1 class="titulo">❤️Hola linda❤️</h1>
+        <p class="descripcion">Haz clic para leer algo especial...</p>
+        <button class="btn-cerrar" onclick="mostrarCarta()">ABRIR</button>
+    </div>
+
+    <!-- Segunda Tarjeta: Tu carta fija -->
+    <div class="card" id="tarjeta-2" style="display: none;">
+        <h1 class="titulo">Para ti...</h1>
+        <p class="descripcion" style="text-align: justify; line-height: 1.6;">
+            No necesito una razón especial para escribirte esto, solo quería que supieras 
+            que has estado en mis pensamientos.<br><br>
+            No sé bien qué es esto que siento, pero sí sé que contigo todo se siente 
+            más ligero, más bonito. Y aunque no tengo todas las palabras, quería que 
+            llegaran estas pocas hasta ti, aunque sea solo para recordarte que 
+            alguien piensa en ti hoy.<br><br>
+            Con cariño,<br>
+            Niño<br><br>
+            <em>P.D. Te dedico la canción "Algo en Ti" de La Leyenda, escúchala por favor 🎶</em>
+        </p>
+        <button class="btn-cerrar" onclick="location.reload()">CERRAR</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
